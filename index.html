@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Новый год на Дунавской: выбираем декор</title>
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Новый год на Дунавской: выбираем декор">
+<meta property="og:description" content="Как будет выглядеть Кофилин с декором. Отметь, что нравится, и отправь выбор в чат.">
+<meta property="og:image" content="https://dwaltert.github.io/kofilin-dekor/img/gen-evening.jpg">
+<meta property="og:url" content="https://dwaltert.github.io/kofilin-dekor/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbf7f1,#14120f);--panel:light-dark(#fff,#1f1b17);--ink:light-dark(#1b1712,#f3ece2);
+--mute:light-dark(#6c6257,#b3a796);--line:light-dark(#e7ddd0,#352e26);--ochre:#d9894a;--ochre-d:light-dark(#a95e22,#e6a46c)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+a{color:var(--ochre-d)}
+.wrap{max-width:620px;margin:0 auto;padding:0 16px}
+header{background:var(--ochre);color:#1b1208;padding:22px 0 18px}
+h1{font-size:28px;line-height:1.1;margin:0;font-weight:600;letter-spacing:-.01em}
+h2{font-size:21px;line-height:1.2;margin:28px 0 6px;font-weight:600}
+.lead{margin:8px 0 0;color:#3b2513}
+.sub{color:var(--mute);margin:0 0 12px;font-size:15px}
+button{font:inherit;color:inherit}
+button:focus-visible,label:focus-within{outline:3px solid var(--ochre);outline-offset:2px}
+.stage,.ang{position:relative;border-radius:14px;overflow:hidden;background:#111;aspect-ratio:9/16;max-height:78vh;margin:0 auto}
+.stage img,.ang img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s}
+.stage img.on,.ang img.on{opacity:1}
+.tag{position:absolute;left:10px;top:10px;background:rgba(20,16,12,.72);color:#fff;font-size:13px;padding:6px 10px;border-radius:99px;pointer-events:none}
+.seg{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--panel);margin:12px 0 4px}
+.seg button{flex:1;border:0;background:none;padding:10px 6px;border-radius:999px;cursor:pointer;min-height:44px;font-weight:500}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.hint{font-size:13px;color:var(--mute);margin:6px 0 0}
+.angles{display:grid;gap:22px}
+.ang{display:block;width:100%;border:0;padding:0;cursor:pointer}
+.cap b{display:block;margin-top:8px}
+.cap span{color:var(--mute);font-size:15px}
+.scen{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.scen button{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:10px 8px;cursor:pointer;text-align:left;min-height:64px}
+.scen button b{display:block;font-size:15px}
+.scen button small{color:var(--mute);font-size:13px}
+.scen button[aria-pressed=true]{border-color:var(--ochre);box-shadow:inset 0 0 0 1px var(--ochre)}
+.group{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:18px 0 8px}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.item{display:grid;grid-template-columns:28px 56px minmax(0,1fr);gap:10px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px;cursor:pointer}
+.item:has(input:checked){border-color:var(--ochre)}
+.item input{width:22px;height:22px;accent-color:var(--ochre);margin:0}
+.item img,.item .ph{width:56px;height:56px;border-radius:8px;object-fit:cover;background:#fff}
+.item .ph{display:grid;place-items:center;background:#f6e6df;font-size:26px}
+.item b{display:block;font-weight:600;line-height:1.25}
+.item small{display:block;color:var(--mute);font-size:13px;line-height:1.35}
+.item .row{display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin-top:2px}
+.item .p{font-weight:600;white-space:nowrap}
+.low{color:#c0392b}
+textarea{width:100%;min-height:70px;border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--panel);color:var(--ink);font:inherit;resize:vertical}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:var(--bg);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:5}
+.bar .wrap{display:flex;align-items:center;gap:12px;padding:0}
+.bar .sum{flex:1;line-height:1.2}
+.bar .sum strong{display:block;font-size:20px}
+.bar .sum span{font-size:13px;opacity:.75}
+.send{background:var(--ochre);color:#1b1208;border:0;border-radius:12px;padding:12px 14px;font-weight:600;cursor:pointer;min-height:48px;text-decoration:none;white-space:nowrap}
+.notes{display:grid;gap:10px}
+.note{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15px}
+.note b{display:block}
+footer{color:var(--mute);font-size:13px;margin:28px 0 10px}
+@media (prefers-reduced-motion:reduce){.stage img,.ang img{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Новый год на Дунавской: выбираем декор</h1>
+<p class="lead">Декор дорисован нейросетью на настоящих фото точки. Посмотри, отметь, что нравится, и отправь выбор в чат. Пока ничего не куплено.</p>
+</div></header>
+
+<main class="wrap">
+<h2>Фасад</h2>
+<div class="stage" id="stage">
+  <img src="img/facade.jpg" data-m="now" alt="Фасад Кофилина на Дунавской 2 сейчас, без украшений">
+  <img src="img/gen-day.jpg" data-m="day" alt="Фасад днём с декором: сосульки под вывеской, хвойная арка у двери, венок, звезда в окне">
+  <img src="img/gen-evening.jpg" data-m="eve" class="on" alt="Фасад вечером с декором и тёплым светом гирлянд">
+  <span class="tag" id="tag">Вечером с декором</span>
+</div>
+<div class="seg" role="group" aria-label="Что показать">
+  <button data-m="now" aria-pressed="false">Сейчас</button>
+  <button data-m="day" aria-pressed="false">Днём</button>
+  <button data-m="eve" aria-pressed="true">Вечером</button>
+</div>
+
+<h2>Другие ракурсы</h2>
+<p class="sub">Нажми на фото, чтобы увидеть, как было.</p>
+<div class="angles">
+  <div><button class="ang" type="button" aria-label="Показать, как было"><img src="img/ang-table-before.jpg" alt="Вид со столика вечером, без украшений" loading="lazy"><img class="on" src="img/ang-table-after.jpg" alt="Вид со столика вечером: сосульки, хвоя над окном и дверью, венок, на столе ветка ели с апельсином и корицей" loading="lazy"><span class="tag">С декором</span></button>
+  <p class="cap"><b>Со столика вечером</b><span>Так точку видят с улицы. На столики можно класть веточку ели с долькой апельсина и корицей.</span></p></div>
+  <div><button class="ang" type="button" aria-label="Показать, как было"><img src="img/ang-wall-before.jpg" alt="Стена с неоновой вывеской Coffee и плющом" loading="lazy"><img class="on" src="img/ang-wall-after.jpg" alt="Неоновая стена с хвоей, шарами, пряничными сердцами и табличкой Srećna Nova 2027" loading="lazy"><span class="tag">С декором</span></button>
+  <p class="cap"><b>Неоновая стена</b><span>Место для фото: хвоя сверху, шары и сердца по плющу, табличка "Srećna Nova 2027".</span></p></div>
+  <div><button class="ang" type="button" aria-label="Показать, как было"><img src="img/ang-window-before.jpg" alt="Окно выдачи, на стекле нарисована сова" loading="lazy"><img class="on" src="img/ang-window-after.jpg" alt="Окно выдачи: сова в шапке и шарфе, огоньки-звёзды по раме, гном и светящиеся домики на полке" loading="lazy"><span class="tag">С декором</span></button>
+  <p class="cap"><b>Окно выдачи</b><span>Сове дорисовать шапку и шарф маркером, на полку посадить гнома и поставить домики.</span></p></div>
+</div>
+
+<h2>Что берём</h2>
+<p class="sub">Выбери готовый вариант или отметь вещи сам. Цены JYSK на 07.12. "Есть" - сколько штук в трёх магазинах Нови-Сада: Stepe 36 / Big / Maxton.</p>
+<div class="scen" role="group" aria-label="Готовые варианты">
+  <button data-s="min" aria-pressed="false"><b>Минимум</b><small id="s-min"></small></button>
+  <button data-s="base" aria-pressed="true"><b>Как на фото</b><small id="s-base"></small></button>
+  <button data-s="max" aria-pressed="false"><b>С размахом</b><small id="s-max"></small></button>
+</div>
+<div id="list"></div>
+
+<h2>Свой вариант</h2>
+<textarea id="comment" placeholder="Что добавить или убрать, кто может съездить в JYSK"></textarea>
+
+<h2>Важно знать</h2>
+<div class="notes">
+  <div class="note"><b>Где забрать</b>JYSK на Bul. vojvode Stepe 36, в Big (Sentandrejski put 11) и в Maxton (Bul. cara Lazara 25b). На сайте можно забронировать, бронь готова через полчаса, платишь на кассе. Уличные гирлянды не доставляют.</div>
+  <div class="note"><b>Розетка снаружи</b>Сосульки, звезда и огоньки работают от сети. Если розетки у входа нет, нужен уличный удлинитель.</div>
+  <div class="note"><b>Венков HOD мало</b>По 1-4 штуки на магазин. Если разберут, есть светящийся венок SPESSARTIN.</div>
+</div>
+<footer>Исходные фото: Google Maps. Декор нарисован нейросетью, размеры примерные.</footer>
+</main>
+
+<div class="bar"><div class="wrap">
+  <div class="sum"><strong id="sum">0 RSD</strong><span id="cnt"></span></div>
+  <a class="send" id="send" href="#" target="_blank" rel="noopener">Отправить выбор в чат</a>
+</div></div>
+
+<script>
+{
+const J='https://jysk.rs/nova-godina-i-bozic/';
+const G=[
+ {t:'Фасад и дверь',items:[
+  {id:'ice',n:'Сосульки под вывеску',s:'SNOTRA 240 LED, 4,7 м, таймер',p:1050,img:'icicle240',u:'novogodisnja-rasveta/spoljasnja-novogodisnja-rasveta/lampice-za-spoljasnji',st:[59,92,1]},
+  {id:'arch',n:'Хвойная арка вокруг двери',s:'EMBLA 180 см ×2 + BOR 150 см с LED',p:2950,img:'embla',u:'novogodisnja-jelka/girlanda-embla-d180cm-zelena-1',st:[52,31,1]},
+  {id:'wreath',n:'Венок с шишками',s:'HOD Ø40 см',p:1000,img:'hod',u:'novogodisnja-jelka/venac-hod-o40cm-sa-sisarkama',st:[3,4,1]},
+  {id:'ficus',n:'Огоньки на фикус',s:'ANTIGORIT 80 LED, уличные',p:350,img:'antigorit',u:'novogodisnja-rasveta/spoljasnja-novogodisnja-rasveta/led-lampice-antigorit',st:[232,242,59]},
+  {id:'santa',n:'Деда Мраз с фонарём у двери',s:'HORNSTEN 80 см',p:3000,img:'hornsten',u:'vilenjaci-i-deda-mrazevi/deda-mraz-hornsten-s44xd25xv80cm-sa-fenjerom',st:[62,44,71]},
+  {id:'lantern',n:'Высокий фонарь у входа',s:'AUGIT 65 см, LED, таймер',p:1950,img:'augit',u:'novogodisnji-svecnjaci/fenjer-augit-s24xd24xv65cm-sa-led-i-tajmerom',st:[21,22,5]},
+  {id:'gnome',n:'Высокий гном у входа',s:'SAFIR 95 см',p:650,img:'safir',u:'vilenjaci-i-deda-mrazevi/novogodisnji-vilenjak-safir-v95cm-crvena',st:[256,386,182]},
+  {id:'litwreath',n:'Светящийся венок',s:'SPESSARTIN Ø36 см, уличный',p:2500,img:'spessartin',u:'novogodisnja-rasveta/spoljasnja-novogodisnja-rasveta/novogodisnji-venac-za',st:[16,16,25]}
+ ]},
+ {t:'Окно выдачи',items:[
+  {id:'owl',n:'Шапка и шарф для совы на стекле',s:'Тем же маркером, что и сова',p:0,emoji:'🦉'},
+  {id:'swag',n:'Хвоя с огоньками над окном',s:'BOR 150 см с 30 LED',p:1150,img:'bor',u:'novogodisnja-jelka/girlanda-bor-d150cm-zelena-sa-30-led',st:[52,46,2]},
+  {id:'star',n:'Большая звезда в окно',s:'KRYOLIT Ø38 см с LED',p:750,img:'kryolit',u:'novogodisnja-rasveta/unutrasnja-novogodisnja-rasveta/novogodisnja-zvezda-3',st:[15,29,32]},
+  {id:'elf',n:'Гном с длинными ногами на полку',s:'KULDE',p:1000,img:'kulde',u:'vilenjaci-i-deda-mrazevi/novogodisnji-vilenjak-kulde-podesive-noge',st:[5,33,7]},
+  {id:'houses',n:'Три светящихся домика',s:'HEL, 3 шт. с LED',p:1350,img:'hel',u:'dekoracija/ukrasna-kucica-hel-3kom-p-sa-led',st:[67,102,0]},
+  {id:'stars',n:'Огоньки-звёзды по раме',s:'PLATIN 150 см, таймер',p:650,img:'platin',u:'novogodisnja-rasveta/unutrasnja-novogodisnja-rasveta/lampice-platin-d150cm-sa',st:[48,44,38]},
+  {id:'small',n:'Маленькие звёзды в стекло',s:'HALIT Ø12 см с LED',p:450,img:'halit',u:'novogodisnja-rasveta/unutrasnja-novogodisnja-rasveta/novogodisnja-zvezda-halit',st:[77,29,45]}
+ ]},
+ {t:'Стойка, стена и столики',items:[
+  {id:'table',n:'Хвоя с шишками по стойке',s:'VERDANDE 200 см',p:1750,img:'verdande',u:'novogodisnja-jelka/girlanda-verdande-d200cm-zelena-sa-sisarkama',st:[39,50,9]},
+  {id:'tree',n:'Ёлочка с огоньками на стойку',s:'GRANE 75 см с 30 LED',p:2750,img:'grane',u:'novogodisnja-jelka/vestacka-jelka-grane-v75-sa-30-led',st:[81,36,4]},
+  {id:'cluster',n:'Плотные огоньки на плющ у неона',s:'KORNSTEN 1000 LED, уличные',p:4500,img:'kornsten',u:'novogodisnja-rasveta/spoljasnja-novogodisnja-rasveta/grozd-lampice-za',st:[106,42,13]},
+  {id:'blanket',n:'Пледы на уличные стулья, 4 шт.',s:'SELENIT 130×170, плюш, 750 за штуку',p:3000,img:'selenit',u:'tekstilni-artikli/plisano-cebe-selenit-130x170-bez',st:[119,274,214]}
+ ]}
+];
+const ALL=G.flatMap(g=>g.items);
+const SC={
+ min:['ice','ficus','star','swag','owl'],
+ base:['ice','arch','wreath','swag','star','ficus','table','tree'],
+ max:['ice','arch','wreath','swag','star','ficus','table','tree','owl','elf','houses','stars','small','santa','blanket']
+};
+const fmt=n=>n.toLocaleString('ru-RU').replace(/\s/g,' ')+' RSD';
+const sumOf=ids=>ALL.filter(i=>ids.includes(i.id)).reduce((s,i)=>s+i.p,0);
+for(const k in SC) document.getElementById('s-'+k).textContent=fmt(sumOf(SC[k]));
+
+document.getElementById('list').innerHTML=G.map(g=>`<p class="group">${g.t}</p><ul>${g.items.map(i=>`<li><label class="item">
+ <input type="checkbox" value="${i.id}">
+ ${i.img?`<img src="img/${i.img}.jpg" alt="" loading="lazy">`:`<span class="ph" aria-hidden="true">${i.emoji}</span>`}
+ <span><b>${i.n}</b><small>${i.s}</small>
+ <span class="row"><small>${i.st?`есть: ${i.st.map(n=>`<span class="${n<5?'low':''}">${n}</span>`).join(' / ')} · <a href="${J+i.u}" target="_blank" rel="noopener">JYSK</a>`:'бесплатно'}</small><span class="p">${i.p?fmt(i.p):'0'}</span></span></span>
+</label></li>`).join('')}</ul>`).join('');
+
+const boxes=[...document.querySelectorAll('#list input')];
+const scB=[...document.querySelectorAll('.scen button')];
+function update(){
+ const ids=boxes.filter(b=>b.checked).map(b=>b.value);
+ document.getElementById('sum').textContent=fmt(sumOf(ids));
+ document.getElementById('cnt').textContent=ids.length?ids.length+' выбрано':'ничего не выбрано';
+ scB.forEach(b=>b.setAttribute('aria-pressed',SC[b.dataset.s].length===ids.length&&SC[b.dataset.s].every(x=>ids.includes(x))));
+ const lines=ALL.filter(i=>ids.includes(i.id)).map(i=>`- ${i.n}${i.p?', '+fmt(i.p):''}`);
+ const c=document.getElementById('comment').value.trim();
+ const text=`Мой выбор декора для Дунавской, ${fmt(sumOf(ids))}:\n${lines.join('\n')||'- пока ничего'}${c?'\n\n'+c:''}`;
+ document.getElementById('send').href='https://t.me/share/url?url='+encodeURIComponent(location.href.split('#')[0])+'&text='+encodeURIComponent(text);
+}
+const setScen=k=>{boxes.forEach(b=>b.checked=SC[k].includes(b.value));update()};
+scB.forEach(b=>b.onclick=()=>setScen(b.dataset.s));
+boxes.forEach(b=>b.onchange=update);
+document.getElementById('comment').oninput=update;
+setScen('base');
+
+const TAG={now:'Сейчас',day:'Днём с декором',eve:'Вечером с декором'};
+const segB=[...document.querySelectorAll('.seg button')];
+segB.forEach(b=>b.onclick=()=>{const m=b.dataset.m;document.querySelectorAll('#stage img').forEach(i=>i.classList.toggle('on',i.dataset.m===m));segB.forEach(x=>x.setAttribute('aria-pressed',x===b));document.getElementById('tag').textContent=TAG[m]});
+document.querySelectorAll('.ang').forEach(b=>b.onclick=()=>{const [before,after]=b.querySelectorAll('img');const on=after.classList.toggle('on');before.classList.toggle('on',!on);b.querySelector('.tag').textContent=on?'С декором':'Было';b.setAttribute('aria-label',on?'Показать, как было':'Показать с декором')});
+document.querySelectorAll('.ang').forEach(b=>b.querySelector('img').classList.remove('on'));
+}
+</script>
+</body>
+</html>
